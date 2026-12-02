@@ -1,100 +1,96 @@
-<!-- Cyber AI-themed profile README -->
-
+<!-- Cybernetic AI profile README — Amir Mahdi Heydari -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=900&color=00F5D4&background=080B12&center=true&vCenter=true&width=760&lines=%3E+INITIALIZING+PROFILE...;AMIR+MAHDI+HEYDARI;AI+DEVELOPER+%7C+PYTHON+PROGRAMMER;SOFTWARE+%26+CYBERSECURITY+ENTHUSIAST;SYSTEMS+ONLINE_%E2%96%88" alt="Cyber AI profile intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=00F5D4&background=080B12&center=true&vCenter=true&width=780&lines=%3E+AMIR+MAHDI+HEYDARI;%3E+AI+%2F+PYTHON+%2F+COMPUTATIONAL+MODELING;%3E+LEARN.+EXPERIMENT.+BUILD." alt="Typing intro" />
 
-<br/>
+### `INTELLIGENCE IN THE LOOP · CURIOSITY IN THE SYSTEM`
 
-![Artificial Intelligence](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-00F5D4?style=for-the-badge&logo=probot&logoColor=080B12&labelColor=080B12)
-![Python](https://img.shields.io/badge/PYTHON-00F5D4?style=for-the-badge&logo=python&logoColor=080B12&labelColor=080B12)
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-00F5D4?style=for-the-badge&logo=kalilinux&logoColor=080B12&labelColor=080B12)
-
-<br/><br/>
+[![Artificial Intelligence](https://img.shields.io/badge/AI-EXPLORATION-00F5D4?style=for-the-badge&logo=probot&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
+[![Python](https://img.shields.io/badge/PYTHON-PROJECTS-00F5D4?style=for-the-badge&logo=python&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
+[![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-LEARNING-00F5D4?style=for-the-badge&logo=kalilinux&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
 
 [![GitHub followers](https://img.shields.io/github/followers/heydari-919?style=for-the-badge&logo=github&color=00F5D4&labelColor=080B12)](https://github.com/heydari-919)
-[![Profile views](https://komarev.com/ghpvc/?username=heydari-919&style=for-the-badge&color=00F5D4&label=VISITORS&labelColor=080B12)](https://github.com/heydari-919)
+[![Profile views](https://komarev.com/ghpvc/?username=heydari-919&style=for-the-badge&color=00F5D4&label=PROFILE%20VIEWS&labelColor=080B12)](https://github.com/heydari-919)
 
 </div>
 
 ---
 
-## `01 // ABOUT ME`
+## `01 / ABOUT`
 
 > **“Even humans are like binary code — made of zeros and ones.”**
 
-I'm **Amir Mahdi Heydari**, an AI developer and Python programmer with a strong interest in software engineering and cybersecurity. I’m fascinated by how intelligent systems work beneath the surface—from neural networks and learning algorithms to LLM-powered applications and autonomous agents.
+I’m **Amir Mahdi Heydari**. I’m interested in artificial intelligence, Python programming, computational modeling, and the systems that make software work. I like learning by building: exploring an idea, turning it into a small experiment, and improving it through iteration.
 
-I enjoy building things from the ground up, experimenting with new technologies, and turning technical ideas into practical projects. My approach is simple: **understand the technology, not just use it.**
+My public work includes an AI/agent concept and a Python-based research project on adaptive time allocation. I’m also learning more about cybersecurity, Linux, and software engineering. I describe these as areas of exploration—not claims of professional expertise.
 
-## `02 // AREAS OF INTEREST`
+## `02 / SKILLS & LEARNING MAP`
 
-```text
-[ ARTIFICIAL INTELLIGENCE ]  Machine Learning · Neural Networks · Deep Learning · LLMs
-[ AI ENGINEERING          ]  AI Agents · Intelligent Automation · Model Architecture
-[ PROGRAMMING             ]  Python · Software Development · Algorithm Design
-[ CYBERSECURITY           ]  Security Research · Computer Systems · Linux
-[ TECHNOLOGY              ]  Open Source · System Architecture · Automation
-```
+| Area | What I’m working with |
+|:--|:--|
+| **Programming** | Python; algorithmic thinking and practical software projects |
+| **AI** | Intelligent-agent concepts, AI systems, and automation ideas |
+| **Modeling** | Computational modeling, simulation, and time-allocation optimization |
+| **Systems** | Linux and computer systems — ongoing learning |
+| **Security** | Cybersecurity fundamentals and responsible security learning |
+| **Workflow** | Git and GitHub for version control and public project work |
 
-## `03 // CURRENT FOCUS`
+*Skill labels reflect public project descriptions and my stated learning interests; they are not certifications or proficiency ratings.*
 
-- Exploring neural networks, model weights, training, and learning mechanisms.
-- Developing ideas for autonomous AI agents and intelligent desktop systems.
-- Expanding my knowledge of cybersecurity, Linux, and computer systems.
-- Building practical projects while strengthening my software engineering skills.
-- Researching new approaches to AI-assisted automation.
+## `03 / PROJECTS & RESEARCH`
 
-## `04 // SELECTED PROJECTS & RESEARCH`
-
-| PROJECT | FIELD | OVERVIEW |
+| Project | Focus | Verified summary |
 |:--|:--:|:--|
-| [**NOVA-AI**](https://github.com/heydari-919/NOVA-AI) | `AI / AGENTS` | An ongoing concept for an intelligent agent exploring autonomous tasks and interaction with digital environments. |
-| [**Time-line-24.12.2**](https://github.com/heydari-919/Time-line-24.12.2) | `PYTHON / MODELING` | Research-oriented exploration of time management, computational modeling, and optimization. |
-| [**AI & Machine Learning**](https://github.com/heydari-919) | `LEARNING / RESEARCH` | Personal experiments focused on understanding intelligent systems from their fundamentals. |
+| [**NOVA-AI**](https://github.com/heydari-919/NOVA-AI) | `AI · AGENTS` | An ongoing WGTR AI concept exploring autonomous tasks and interaction with digital environments. |
+| [**Time-line-24.12.2**](https://github.com/heydari-919/Time-line-24.12.2) | `PYTHON · MODELING` | Independent research into computational time-management models and optimization, including adaptive scheduling. |
+| [**WGTR-AI-**](https://github.com/heydari-919/WGTR-AI-) | `AI · PROJECT` | WGTR AI project repository. |
 
-## `05 // TOOLKIT`
+## `04 / CURRENT QUESTS`
+
+- Study how intelligent systems learn, reason, and make decisions.
+- Explore agent-driven automation and practical AI project ideas.
+- Develop the Time-line research into clearer models and simulations.
+- Strengthen Python, software-engineering, Linux, and cybersecurity fundamentals.
+
+## `05 / GITHUB TELEMETRY`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-00F5D4?style=for-the-badge&logo=python&logoColor=080B12&labelColor=080B12)
-![Linux](https://img.shields.io/badge/Linux-00F5D4?style=for-the-badge&logo=linux&logoColor=080B12&labelColor=080B12)
-![Git](https://img.shields.io/badge/Git-00F5D4?style=for-the-badge&logo=git&logoColor=080B12&labelColor=080B12)
-![GitHub](https://img.shields.io/badge/GitHub-00F5D4?style=for-the-badge&logo=github&logoColor=080B12&labelColor=080B12)
+**Verified public-account snapshot · 2026-12-02**
+
+| Public repositories | Stars across listed repositories | Forks across listed repositories |
+|:--:|:--:|:--:|
+| **4** | **2** | **0** |
+
+<sub>Snapshot calculated from the four public repositories visible on my profile at the date above. These counts can change.</sub>
+
+<br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=heydari-919&show_icons=true&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9&bg_color=080B12&hide_border=true&include_all_commits=true" alt="GitHub profile statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heydari-919&layout=compact&title_color=00F5D4&text_color=C9D1D9&bg_color=080B12&hide_border=true" alt="Most-used languages from public repositories" />
+
+<br/>
+
+[![GitHub streak](https://streak-stats.demolab.com?user=heydari-919&background=080B12&ring=00F5D4&fire=FF4D6D&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=00F5D4&sideLabels=00F5D4&dates=8B949E&hide_border=true)](https://github.com/heydari-919)
 
 </div>
 
-## `06 // PHILOSOPHY`
+## `06 / PRINCIPLES`
 
 ```text
 UNDERSTAND THE SYSTEM.
 QUESTION THE DEFAULTS.
-EXPERIMENT, LEARN, AND BUILD.
+BUILD SMALL. LEARN FAST.
 ```
 
-I value independent thinking, continuous learning, and experimentation. My goal is to grow into an AI engineer and technology entrepreneur, creating intelligent systems that solve meaningful real-world problems.
+I value independent thinking, clear experiments, and steady progress. My long-term goal is to grow as an AI engineer and technology entrepreneur, creating useful intelligent systems.
 
-## `07 // GITHUB TELEMETRY`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=heydari-919&show_icons=true&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9&bg_color=080B12&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heydari-919&layout=compact&title_color=00F5D4&text_color=C9D1D9&bg_color=080B12&hide_border=true" alt="Top languages" />
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=heydari-919&background=080B12&ring=00F5D4&fire=FF4D6D&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=00F5D4&sideLabels=00F5D4&dates=8B949E&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
-## `08 // CONNECT`
+## `07 / CONNECT`
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/TELEGRAM-00F5D4?style=for-the-badge&logo=telegram&logoColor=080B12&labelColor=080B12)](https://t.me/Heydari_0001)
-[![GitHub](https://img.shields.io/badge/GITHUB-00F5D4?style=for-the-badge&logo=github&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
-
-<br/><br/>
+[![GitHub](https://img.shields.io/badge/GITHUB-HEYDARI--919-00F5D4?style=for-the-badge&logo=github&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-CONNECT-00F5D4?style=for-the-badge&logo=telegram&logoColor=080B12&labelColor=080B12)](https://t.me/Heydari_0001)
 
 `BUILDING INTELLIGENT SYSTEMS // EXPLORING THE DIGITAL FRONTIER`
 
