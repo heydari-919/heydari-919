@@ -1,13 +1,13 @@
 <!-- Cybernetic AI profile README — Amir Mahdi Heydari -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=00F5D4&background=080B12&center=true&vCenter=true&width=780&lines=%3E+AMIR+MAHDI+HEYDARI;%3E+AI+%2F+PYTHON+%2F+COMPUTATIONAL+MODELING;%3E+LEARN.+EXPERIMENT.+BUILD." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=00F5D4&background=080B12&center=true&vCenter=true&width=780&lines=%3E+AMIR+MAHDI+HEYDARI;%3E+AI+%2F+PYTHON+%2F+CYBERSECURITY;%3E+LEARN.+EXPERIMENT.+BUILD." alt="Typing intro" />
 
 ### `INTELLIGENCE IN THE LOOP · CURIOSITY IN THE SYSTEM`
 
 [![Artificial Intelligence](https://img.shields.io/badge/AI-EXPLORATION-00F5D4?style=for-the-badge&logo=probot&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
 [![Python](https://img.shields.io/badge/PYTHON-PROJECTS-00F5D4?style=for-the-badge&logo=python&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
-[![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-LEARNING-00F5D4?style=for-the-badge&logo=kalilinux&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
+[![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-SKILLS-00F5D4?style=for-the-badge&logo=kalilinux&logoColor=080B12&labelColor=080B12)](https://github.com/heydari-919)
 
 [![GitHub followers](https://img.shields.io/github/followers/heydari-919?style=for-the-badge&logo=github&color=00F5D4&labelColor=080B12)](https://github.com/heydari-919)
 [![Profile views](https://komarev.com/ghpvc/?username=heydari-919&style=for-the-badge&color=00F5D4&label=PROFILE%20VIEWS&labelColor=080B12)](https://github.com/heydari-919)
@@ -20,22 +20,23 @@
 
 > **“Even humans are like binary code — made of zeros and ones.”**
 
-I’m **Amir Mahdi Heydari**. I’m interested in artificial intelligence, Python programming, computational modeling, and the systems that make software work. I like learning by building: exploring an idea, turning it into a small experiment, and improving it through iteration.
+I’m **Amir Mahdi Heydari**. My interests and skills include artificial intelligence, Python programming, computational modeling, cybersecurity, and the systems that make software work. I enjoy turning technical ideas into practical projects and improving them through experimentation.
 
-My public work includes an AI/agent concept and a Python-based research project on adaptive time allocation. I’m also learning more about cybersecurity, Linux, and software engineering. I describe these as areas of exploration—not claims of professional expertise.
+My public work includes an AI/agent concept and a Python-based research project on adaptive time allocation. I focus on building useful systems and understanding how they work, from intelligent software to secure computing environments.
 
-## `02 / SKILLS & LEARNING MAP`
+## `02 / SKILLS & TOOLKIT`
 
-| Area | What I’m working with |
+| Area | Skills |
 |:--|:--|
-| **Programming** | Python; algorithmic thinking and practical software projects |
-| **AI** | Intelligent-agent concepts, AI systems, and automation ideas |
-| **Modeling** | Computational modeling, simulation, and time-allocation optimization |
-| **Systems** | Linux and computer systems — ongoing learning |
-| **Security** | Cybersecurity fundamentals and responsible security learning |
-| **Workflow** | Git and GitHub for version control and public project work |
+| **Programming** | Python, algorithmic thinking, software development |
+| **Artificial Intelligence** | AI systems, intelligent-agent concepts, automation |
+| **Computational Modeling** | Modeling, simulation, time-allocation optimization |
+| **Cybersecurity** | Network security, security fundamentals, threat awareness, vulnerability assessment, defensive security, and ethical security testing |
+| **Systems & Security Tools** | Linux, Kali Linux, command-line tools, computer systems |
+| **Security Concepts** | Cryptography fundamentals, secure practices, and security analysis |
+| **Development Workflow** | Git, GitHub, version control, open-source collaboration |
 
-*Skill labels reflect public project descriptions and my stated learning interests; they are not certifications or proficiency ratings.*
+*Cybersecurity skills are applied responsibly and only in authorized, controlled environments.*
 
 ## `03 / PROJECTS & RESEARCH`
 
@@ -47,10 +48,10 @@ My public work includes an AI/agent concept and a Python-based research project 
 
 ## `04 / CURRENT QUESTS`
 
-- Study how intelligent systems learn, reason, and make decisions.
 - Explore agent-driven automation and practical AI project ideas.
 - Develop the Time-line research into clearer models and simulations.
-- Strengthen Python, software-engineering, Linux, and cybersecurity fundamentals.
+- Build secure, reliable software and strengthen system-level thinking.
+- Apply cybersecurity knowledge to defensive analysis and authorized security testing.
 
 ## `05 / GITHUB TELEMETRY`
 
@@ -81,6 +82,7 @@ My public work includes an AI/agent concept and a Python-based research project 
 UNDERSTAND THE SYSTEM.
 QUESTION THE DEFAULTS.
 BUILD SMALL. LEARN FAST.
+DEFEND WHAT YOU BUILD.
 ```
 
 I value independent thinking, clear experiments, and steady progress. My long-term goal is to grow as an AI engineer and technology entrepreneur, creating useful intelligent systems.
